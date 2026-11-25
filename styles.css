@@ -18,6 +18,7 @@
 }
 
 .sidebar {
-    color: var(--sidebar-button-color);
+    background-color: var(--sidebar-button-color);
+    color: white;
 }
 
