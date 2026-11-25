@@ -1,0 +1,23 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --sidebar-button-color: #1992d4;
+    --header-color: white;
+    --main-bg-color: #e3e9f0;
+    --card-shadow-color: #efb426;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr;
+}
+
+.sidebar {
+    color: #1992D4;
+}
+
