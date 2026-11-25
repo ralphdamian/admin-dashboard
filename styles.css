@@ -18,6 +18,6 @@
 }
 
 .sidebar {
-    color: #1992D4;
+    color: var(--sidebar-button-color);
 }
 
