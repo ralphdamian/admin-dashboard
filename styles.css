@@ -29,6 +29,7 @@
     background-color: var(--main-bg-color);
     display: grid;
     grid-template: 1fr / 2fr 1fr;
+    gap: 24px;
 }
 
 .main-content-sidebar {
