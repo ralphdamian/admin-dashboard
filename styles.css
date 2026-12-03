@@ -9,6 +9,7 @@
     --header-color: white;
     --main-bg-color: #e3e9f0;
     --card-shadow-color: #efb426;
+    --card-border-color: #d1d5db;
 }
 
 .wrapper {
@@ -47,7 +48,10 @@
 .card {
     display: flex;
     flex-direction: column;
-    border: 1px solid black;
+    background-color: white;
+    border: 1px solid var(--card-border-color);
     border-radius: 8px;
+    width: 450px;
+    padding: 30px 30px 30px 24px;
 }
 
