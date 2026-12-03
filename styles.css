@@ -55,3 +55,12 @@
     padding: 30px 30px 30px 24px;
 }
 
+.header {
+    display: grid;
+    grid-template: 1f 1fr / 2fr 1fr;
+    padding-left: 44px;
+}
+
+.header-toolbar {
+    display: flex;
+}
