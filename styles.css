@@ -2,6 +2,8 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+
+    font-family: roboto;
 }
 
 :root {
@@ -26,6 +28,7 @@
     width: minmax(300px, 1fr);
     justify-items: center;
     align-items: center;
+    padding-top: 16px;
 }
 
 .sidebar li {
@@ -39,6 +42,7 @@
     gap: 24px;
     padding-left: 32px;
     padding-right: 32px;
+    padding-top: 32px;
 }
 
 .main-content-sidebar {
@@ -77,6 +81,7 @@
     display: flex;
     justify-content: space-between;
     gap: 100px;
+    padding-top: 16px;
 }
 
 .header-userMenu {
@@ -112,6 +117,27 @@
 .userGreeting-text {
     display: flex;
     flex-direction: column;
+}
+
+.sidebar h1 {
+    margin-bottom: 32px;
+}
+
+.list-primary {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 32px;
+    gap: 16px;
+}
+
+.list-secondary {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar a {
+    text-decoration: none;
 }
 
 
