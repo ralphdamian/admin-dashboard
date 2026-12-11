@@ -132,6 +132,22 @@
     grid-row-end: 3;
 }
 
+.greetingButtons {
+    display: flex;
+    gap: 30px;
+}
+
+.header-greeting button {
+    border: none;
+    background-color: var(--sidebar-button-color);
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    height: 40px;
+    width: 100px;
+}
+
 .userGreeting {
     display: flex;
     gap: 16px;
@@ -170,12 +186,16 @@
     padding: 30px 30px 30px 24px;
     width: 400px;
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
 }
 
 .trending {
     display: flex;
     flex-direction: column;
     flex: 1;
+    margin-top: 16px;
 }
 
 
