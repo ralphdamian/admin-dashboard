@@ -11,6 +11,7 @@
     --main-bg-color: #e3e9f0;
     --card-shadow-color: #efb426;
     --card-border-color: #d1d5db;
+    --muted-text: #636363;
 }
 
 .wrapper {
@@ -90,6 +91,10 @@
     border-left-color: var(--card-shadow-color);
 }
 
+.card p {
+    color: var(--muted-text);
+}
+
 .header {
     display: grid;
     grid-template: 1fr 1fr;
@@ -116,6 +121,7 @@
     display: flex;
     flex: 1;
     max-width: 600px;
+    gap: 20px;
 }
 
 #searchbar {
@@ -123,6 +129,11 @@
     border: none;
     border-radius: 8px;
     flex: 1;
+}
+
+#search-icon {
+    height: 24px;
+    width: 24px;
 }
 
 .header-greeting {
@@ -183,12 +194,27 @@
     border: 1px solid var(--card-border-color);
     border-radius: 8px;
     background-color: white;
-    padding: 30px 30px 30px 24px;
+    padding: 32px 32px 32px 32px;
     width: 400px;
     flex: 1;
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: space-between;
+}
+
+.announcement p {
+    color: var(--muted-text);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.announcement:not(:last-child) {
+    padding-bottom: 16px;
+}
+
+.announcement + .announcement {
+    border-top: 1px solid var(--card-border-color);
+    padding-top: 16px;
 }
 
 .trending {
