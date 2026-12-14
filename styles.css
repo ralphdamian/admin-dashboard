@@ -136,6 +136,16 @@ search img {
     width: 24px;
 }
 
+.header-notifications img {
+    height: 24px;
+    width: 24px;
+}
+
+.header-notifications {
+    border: none;
+    background-color: transparent;
+}
+
 .header-greeting {
     display: flex;
     justify-content: space-between;
