@@ -29,10 +29,14 @@
     justify-items: center;
     align-items: center;
     padding-top: 16px;
+    padding-left: 24px;
+    padding-right: 24px;
 }
 
 .sidebar a {
     font-size: 24px;
+    color: inherit;
+    font-weight: 500;
 }
 
 .sidebar h1 {
@@ -75,11 +79,6 @@
 }
 
 .sidebar .dashboard-icon {
-    height: 36px;
-    width: 36px;
-}
-
-.sidebar h1>img {
     height: 36px;
     width: 36px;
 }
