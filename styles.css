@@ -46,6 +46,11 @@
     padding-bottom: 128px;
 }
 
+.icon {
+    height: 24px;
+    width: 24px;
+}
+
 .main-content-cards-section {
     display: flex;
     flex-direction: column;
