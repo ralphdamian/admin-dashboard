@@ -31,6 +31,10 @@
     padding-top: 16px;
 }
 
+.sidebar a {
+    font-size: 24px;
+}
+
 .sidebar h1 {
     display: flex;
     gap: 16px;
@@ -40,7 +44,7 @@
 .sidebar li>a {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 24px;
 }
 
 .sidebar li {
@@ -67,10 +71,15 @@
 .sidebar .icon {
     height: 28px;
     width: 28px;
+    filter: invert(1);
+}
+
+.sidebar .dashboard-icon {
+    height: 36px;
+    width: 36px;
 }
 
 .sidebar h1>img {
-    filter: invert(1);
     height: 36px;
     width: 36px;
 }
