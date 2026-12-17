@@ -107,10 +107,13 @@
 .card-buttons {
     margin-top: auto;
     align-self: flex-end;
+    display: flex;
+    gap: 24px;
 }
 
 .card-buttons button {
     border: none;
+    background-color: transparent;
 }
 
 .card {
@@ -264,6 +267,45 @@ search img {
     flex-direction: column;
     flex: 1;
     margin-top: 16px;
+}
+
+.profile-image {
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-image-large {
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.trender {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.trender p+p {
+    color: var(--muted-text);
+}
+
+.userGreeting-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.userGreeting-text p {
+    font-weight: 500;
+}
+
+.userGreeting-text span {
+    font-size: 24px;
+    font-weight: 700;
 }
 
 
